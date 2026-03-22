@@ -1,0 +1,9 @@
+{
+  "name": "openconsent",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": ["sdk", "server"],
+  "description": "OpenConsent Protocol — cryptographic trust layer for FHIR consent enforcement",
+  "author": "Jay Ambat",
+  "license": "MIT"
+}

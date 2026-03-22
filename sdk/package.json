@@ -1,0 +1,32 @@
+{
+  "name": "@openconsent/sdk",
+  "version": "0.1.0",
+  "description": "The cryptographic trust layer for FHIR consent enforcement. Patient-controlled DID identity, signed FHIR R4 Consent resources, cryptographic revocation, and tamper-evident audit logs.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "keywords": [
+    "fhir", "health", "consent", "did", "decentralized-identity",
+    "cryptography", "ed25519", "hipaa", "hl7", "patient-privacy",
+    "healthcare", "audit", "ihe-pcf"
+  ],
+  "author": "Jay Ambat",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jayambat/openconsent-sdk"
+  },
+  "homepage": "https://openconsent.io",
+  "scripts": {
+    "test": "node --input-type=module < test-runner.mjs"
+  },
+  "dependencies": {
+    "@noble/ed25519": "^2.2.3",
+    "@noble/hashes": "^1.7.2",
+    "uuid": "^11.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2",
+    "@types/node": "^22.13.14",
+    "ts-node": "^10.9.2"
+  }
+}
